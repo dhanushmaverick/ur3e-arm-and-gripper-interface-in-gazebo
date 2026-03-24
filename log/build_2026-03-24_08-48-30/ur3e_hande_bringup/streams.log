@@ -1,0 +1,20 @@
+[2.324s] Invoking command in '/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/src/ur3e_hande_bringup': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/build/ur3e_hande_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/install/ur3e_hande_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur3e_hande_bringup build --build-base /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/build/ur3e_hande_bringup/build install --record /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/build/ur3e_hande_bringup/install.log --single-version-externally-managed install_data
+[3.109s] running egg_info
+[3.173s] writing ../../build/ur3e_hande_bringup/ur3e_hande_bringup.egg-info/PKG-INFO
+[3.174s] writing dependency_links to ../../build/ur3e_hande_bringup/ur3e_hande_bringup.egg-info/dependency_links.txt
+[3.174s] writing requirements to ../../build/ur3e_hande_bringup/ur3e_hande_bringup.egg-info/requires.txt
+[3.175s] writing top-level names to ../../build/ur3e_hande_bringup/ur3e_hande_bringup.egg-info/top_level.txt
+[3.300s] reading manifest file '../../build/ur3e_hande_bringup/ur3e_hande_bringup.egg-info/SOURCES.txt'
+[3.303s] writing manifest file '../../build/ur3e_hande_bringup/ur3e_hande_bringup.egg-info/SOURCES.txt'
+[3.303s] running build
+[3.303s] running build_py
+[3.304s] running install
+[3.319s] running install_lib
+[3.385s] running install_data
+[3.386s] copying package.xml -> /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/install/ur3e_hande_bringup/share/ur3e_hande_bringup
+[3.386s] running install_egg_info
+[3.453s] removing '/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/install/ur3e_hande_bringup/lib/python3.12/site-packages/ur3e_hande_bringup-0.0.0-py3.12.egg-info' (and everything under it)
+[3.454s] Copying ../../build/ur3e_hande_bringup/ur3e_hande_bringup.egg-info to /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/install/ur3e_hande_bringup/lib/python3.12/site-packages/ur3e_hande_bringup-0.0.0-py3.12.egg-info
+[3.457s] running install_scripts
+[3.888s] writing list of installed files to '/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/build/ur3e_hande_bringup/install.log'
+[3.947s] Invoked command in '/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/src/ur3e_hande_bringup' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/build/ur3e_hande_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/install/ur3e_hande_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur3e_hande_bringup build --build-base /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/build/ur3e_hande_bringup/build install --record /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/build/ur3e_hande_bringup/install.log --single-version-externally-managed install_data
