@@ -1,0 +1,19 @@
+[0.777s] Invoking command in '/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/src/ur3e_hande_bringup': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/build/ur3e_hande_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/install/ur3e_hande_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur3e_hande_bringup build --build-base /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/build/ur3e_hande_bringup/build install --record /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/build/ur3e_hande_bringup/install.log --single-version-externally-managed install_data
+[0.994s] running egg_info
+[1.011s] writing ../../build/ur3e_hande_bringup/ur3e_hande_bringup.egg-info/PKG-INFO
+[1.011s] writing dependency_links to ../../build/ur3e_hande_bringup/ur3e_hande_bringup.egg-info/dependency_links.txt
+[1.011s] writing requirements to ../../build/ur3e_hande_bringup/ur3e_hande_bringup.egg-info/requires.txt
+[1.011s] writing top-level names to ../../build/ur3e_hande_bringup/ur3e_hande_bringup.egg-info/top_level.txt
+[1.047s] reading manifest file '../../build/ur3e_hande_bringup/ur3e_hande_bringup.egg-info/SOURCES.txt'
+[1.048s] writing manifest file '../../build/ur3e_hande_bringup/ur3e_hande_bringup.egg-info/SOURCES.txt'
+[1.048s] running build
+[1.048s] running build_py
+[1.048s] running install
+[1.053s] running install_lib
+[1.072s] running install_data
+[1.072s] running install_egg_info
+[1.090s] removing '/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/install/ur3e_hande_bringup/lib/python3.12/site-packages/ur3e_hande_bringup-0.0.0-py3.12.egg-info' (and everything under it)
+[1.091s] Copying ../../build/ur3e_hande_bringup/ur3e_hande_bringup.egg-info to /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/install/ur3e_hande_bringup/lib/python3.12/site-packages/ur3e_hande_bringup-0.0.0-py3.12.egg-info
+[1.092s] running install_scripts
+[1.213s] writing list of installed files to '/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/build/ur3e_hande_bringup/install.log'
+[1.234s] Invoked command in '/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/src/ur3e_hande_bringup' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/build/ur3e_hande_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/install/ur3e_hande_bringup/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ur3e_hande_bringup build --build-base /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/build/ur3e_hande_bringup/build install --record /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/build/ur3e_hande_bringup/install.log --single-version-externally-managed install_data

@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/src/robotiq_hande_description
+CMAKE_SOURCE_DIR = /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/src/robotiq_hande_description
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/build/robotiq_hande_description
+CMAKE_BINARY_DIR = /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/build/robotiq_hande_description
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -142,9 +142,9 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/build/robotiq_hande_description/CMakeFiles /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/build/robotiq_hande_description//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/build/robotiq_hande_description/CMakeFiles /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/build/robotiq_hande_description//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e_hande_ros_ws/build/robotiq_hande_description/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/dhanush_maverick/Documents/Dhanush_Linux_ws/ur3e-arm-and-gripper-interface-in-gazebo/build/robotiq_hande_description/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
